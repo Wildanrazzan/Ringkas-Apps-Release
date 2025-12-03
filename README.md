@@ -23,7 +23,7 @@ Pengguna dapat membuat akun, menambah dompet, mencatat transaksi, serta melihat 
 
 ## Klik link di bawah untuk mengunduh APK versi terbaru:
 
-👉 https://github.com/Wildanrazzan/Ringkas-Apps-Release/releases/download/v1.0.0/Ringkas.apk
+👉 [Download Aplikasi Ringkas](https://github.com/Wildanrazzan/Ringkas-Apps-Release/releases/download/v1.0.0/Ringkas.apk)
 
 ## 🛠️ Teknologi yang Digunakan
 
